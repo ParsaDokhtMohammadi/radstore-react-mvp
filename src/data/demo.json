@@ -1,0 +1,21 @@
+{
+  "id": "demo",
+  "first": "آرمان",
+  "last": "رضایی",
+  "phone": "09120000000",
+  "email": "arman@example.com",
+  "addresses": [
+    {
+      "id": "demo-address",
+      "receiver": "آرمان رضایی",
+      "phone": "09120000000",
+      "province": "تهران",
+      "city": "تهران",
+      "postal": "۱۴۳۵۷۱۲۳۴۵",
+      "street": "خیابان ولیعصر، خیابان سرو",
+      "building": "۱۲",
+      "unit": "۳"
+    }
+  ],
+  "defaultAddress": "demo-address"
+}

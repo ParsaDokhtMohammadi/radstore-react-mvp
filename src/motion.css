@@ -1,0 +1,127 @@
+.collection-track {
+  --gap: 16px;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 3 * var(--gap)) / 4);
+  gap: var(--gap);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding-block: 4px;
+}
+.collection-track::-webkit-scrollbar {
+  display: none;
+}
+.collection-track > * {
+  scroll-snap-align: start;
+  min-width: 0;
+}
+.collection-track :focus-visible {
+  outline-offset: -2px;
+}
+.collection-controls {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+}
+.collection-controls::before {
+  content: '';
+  height: 1px;
+  background: var(--line);
+  flex: 1;
+  margin-inline-end: 8px;
+}
+.collection-controls button {
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  display: grid;
+  place-items: center;
+}
+.collection-controls button:enabled:hover {
+  border-color: var(--red);
+}
+@media (max-width: 1000px) {
+  .collection-track {
+    --gap: 12px;
+    grid-auto-columns: calc((100% - 2 * var(--gap)) / 3);
+  }
+}
+@media (max-width: 760px) {
+  .collection-track {
+    grid-auto-columns: calc((100% - var(--gap)) / 2.15);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .collection-track {
+    scroll-behavior: smooth;
+  }
+  .page-enter {
+    animation: enter-page 450ms cubic-bezier(0.22, 0.6, 0.35, 1);
+  }
+  .page-enter section:not(.scroll-reveal) {
+    animation: enter-page 260ms ease-out;
+  }
+  .info-panels details::details-content {
+    opacity: 0;
+    overflow: clip;
+    transition:
+      opacity 240ms ease,
+      content-visibility 240ms allow-discrete;
+  }
+  .info-panels details[open]::details-content {
+    opacity: 1;
+  }
+  @supports (interpolate-size: allow-keywords) {
+    .info-panels details::details-content {
+      interpolate-size: allow-keywords;
+      block-size: 0;
+      transition:
+        opacity 240ms ease,
+        block-size 240ms ease,
+        content-visibility 240ms allow-discrete;
+    }
+    .info-panels details[open]::details-content {
+      block-size: auto;
+    }
+  }
+  @keyframes enter-page {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .modal,
+  .modal::backdrop {
+    opacity: 0;
+    transition:
+      opacity 180ms ease-in,
+      display 180ms allow-discrete,
+      overlay 180ms allow-discrete;
+  }
+  .modal[open],
+  .modal[open]::backdrop {
+    opacity: 1;
+    transition-duration: 240ms;
+    transition-timing-function: ease-out;
+  }
+  @starting-style {
+    .modal[open],
+    .modal[open]::backdrop {
+      opacity: 0;
+    }
+  }
+  .modal:not([open]),
+  .modal:not([open])::backdrop {
+    pointer-events: none;
+  }
+}

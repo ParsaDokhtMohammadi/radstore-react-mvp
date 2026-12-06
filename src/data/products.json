@@ -1,0 +1,3380 @@
+[
+  {
+    "id": "rad-001",
+    "slug": "graphite-hoodie",
+    "name": "هودی گرافیکی گرافیت",
+    "description": "چاپ درشت سینه و شانه‌های افتاده به این هودی فرم آزاد و خیابانی داده است.",
+    "category": "پوشاک مردانه",
+    "subcategory": "هودی و سویشرت",
+    "price": 1890000,
+    "salePrice": 1512000,
+    "brand": "آرک",
+    "images": [
+      "/images/products/19461555.webp",
+      "/images/products/19461554.webp",
+      "/images/products/19461557.webp"
+    ],
+    "colors": [
+      {
+        "name": "مشکی",
+        "hex": "#19191b"
+      },
+      {
+        "name": "سرمه‌ای",
+        "hex": "#253448"
+      }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "variants": [
+      {
+        "color": "مشکی",
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "color": "مشکی",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "color": "مشکی",
+        "size": "L",
+        "stock": 7
+      },
+      {
+        "color": "مشکی",
+        "size": "XL",
+        "stock": 9
+      },
+      {
+        "color": "سرمه‌ای",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "color": "سرمه‌ای",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "color": "سرمه‌ای",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "color": "سرمه‌ای",
+        "size": "XL",
+        "stock": 10
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 12,
+    "specs": {
+      "جنس": "دورس پنبه‌ای",
+      "نوع": "هودی و سویشرت",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "شست‌وشو با آب سرد"
+    },
+    "featured": true,
+    "bestSeller": true,
+    "newArrival": true
+  },
+  {
+    "id": "rad-002",
+    "slug": "drift-denim",
+    "name": "کت جین دریفت",
+    "description": "طرح روی جین و قد کوتاه آن برای لایه‌پوشی روی تاپ یا تیشرت مناسب است.",
+    "category": "پوشاک زنانه",
+    "subcategory": "کت و کاپشن",
+    "price": 2890000,
+    "salePrice": null,
+    "brand": "فُرم",
+    "images": [
+      "/images/products/33060239.webp",
+      "/images/products/33060237.webp",
+      "/images/products/33060241.webp"
+    ],
+    "colors": [
+      {
+        "name": "آبی",
+        "hex": "#5e86a2"
+      },
+      {
+        "name": "ذغالی",
+        "hex": "#454747"
+      }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "variants": [
+      {
+        "color": "آبی",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "color": "آبی",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "color": "آبی",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "color": "آبی",
+        "size": "XL",
+        "stock": 10
+      },
+      {
+        "color": "ذغالی",
+        "size": "S",
+        "stock": 5
+      },
+      {
+        "color": "ذغالی",
+        "size": "M",
+        "stock": 7
+      },
+      {
+        "color": "ذغالی",
+        "size": "L",
+        "stock": 9
+      },
+      {
+        "color": "ذغالی",
+        "size": "XL",
+        "stock": 11
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 29,
+    "specs": {
+      "جنس": "دنیم پنبه‌ای",
+      "نوع": "کت و کاپشن",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "خشک‌شویی"
+    },
+    "featured": true,
+    "bestSeller": true,
+    "newArrival": true
+  },
+  {
+    "id": "rad-003",
+    "slug": "metro-low",
+    "name": "کتانی مترو لو",
+    "description": "پنجه روشن و رویه دو رنگ با یقه کوتاه، حال‌وهوای کتانی‌های کلاسیک را زنده می‌کند.",
+    "category": "کفش",
+    "subcategory": "کتانی",
+    "price": 3490000,
+    "salePrice": 2966000,
+    "brand": "راستین",
+    "images": [
+      "/images/products/24740380.webp",
+      "/images/products/24740379.webp",
+      "/images/products/24740381.webp"
+    ],
+    "colors": [
+      {
+        "name": "مشکی",
+        "hex": "#19191b"
+      },
+      {
+        "name": "سفید",
+        "hex": "#f6f5f2"
+      }
+    ],
+    "sizes": ["۳۸", "۳۹", "۴۰", "۴۱", "۴۲", "۴۳"],
+    "variants": [
+      {
+        "color": "مشکی",
+        "size": "۳۸",
+        "stock": 5
+      },
+      {
+        "color": "مشکی",
+        "size": "۳۹",
+        "stock": 7
+      },
+      {
+        "color": "مشکی",
+        "size": "۴۰",
+        "stock": 9
+      },
+      {
+        "color": "مشکی",
+        "size": "۴۱",
+        "stock": 11
+      },
+      {
+        "color": "مشکی",
+        "size": "۴۲",
+        "stock": 0
+      },
+      {
+        "color": "مشکی",
+        "size": "۴۳",
+        "stock": 6
+      },
+      {
+        "color": "سفید",
+        "size": "۳۸",
+        "stock": 6
+      },
+      {
+        "color": "سفید",
+        "size": "۳۹",
+        "stock": 8
+      },
+      {
+        "color": "سفید",
+        "size": "۴۰",
+        "stock": 10
+      },
+      {
+        "color": "سفید",
+        "size": "۴۱",
+        "stock": 0
+      },
+      {
+        "color": "سفید",
+        "size": "۴۲",
+        "stock": 5
+      },
+      {
+        "color": "سفید",
+        "size": "۴۳",
+        "stock": 7
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 46,
+    "specs": {
+      "جنس": "چرم مصنوعی و مش",
+      "نوع": "کتانی",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "با دستمال مرطوب تمیز شود"
+    },
+    "featured": true,
+    "bestSeller": true,
+    "newArrival": true
+  },
+  {
+    "id": "rad-004",
+    "slug": "oat-knit",
+    "name": "پلیور بافت اُت",
+    "description": "بافت کشی درشت و یقه بلند کوتاه، این پلیور را برای روزهای خنک کاربردی می‌کند.",
+    "category": "پوشاک زنانه",
+    "subcategory": "بافت و پلیور",
+    "price": 1490000,
+    "salePrice": null,
+    "brand": "نُو",
+    "images": [
+      "/images/products/7760234.webp",
+      "/images/products/7760233.webp",
+      "/images/products/7760235.webp"
+    ],
+    "colors": [
+      {
+        "name": "بژ",
+        "hex": "#c6b29a"
+      },
+      {
+        "name": "قهوه‌ای",
+        "hex": "#78503b"
+      }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "variants": [
+      {
+        "color": "بژ",
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "color": "بژ",
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "color": "بژ",
+        "size": "L",
+        "stock": 10
+      },
+      {
+        "color": "بژ",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "color": "قهوه‌ای",
+        "size": "S",
+        "stock": 7
+      },
+      {
+        "color": "قهوه‌ای",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "color": "قهوه‌ای",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "color": "قهوه‌ای",
+        "size": "XL",
+        "stock": 4
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 63,
+    "specs": {
+      "جنس": "ترکیب پنبه و اکریلیک",
+      "نوع": "بافت و پلیور",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "شست‌وشو با آب سرد"
+    },
+    "featured": true,
+    "bestSeller": false,
+    "newArrival": true
+  },
+  {
+    "id": "rad-005",
+    "slug": "boxy-tee",
+    "name": "تیشرت بیسیک باکسی",
+    "description": "یقه گرد و دوخت ساده این تیشرت برای پوشیدن تکی یا زیر پیراهن طراحی شده است.",
+    "category": "پوشاک مردانه",
+    "subcategory": "تیشرت",
+    "price": 690000,
+    "salePrice": 621000,
+    "brand": "اُربن",
+    "images": [
+      "/images/products/18186106.webp",
+      "/images/products/18186105.webp"
+    ],
+    "colors": [
+      {
+        "name": "سفید",
+        "hex": "#f6f5f2"
+      },
+      {
+        "name": "مشکی",
+        "hex": "#19191b"
+      }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "variants": [
+      {
+        "color": "سفید",
+        "size": "S",
+        "stock": 7
+      },
+      {
+        "color": "سفید",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "color": "سفید",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "color": "سفید",
+        "size": "XL",
+        "stock": 4
+      },
+      {
+        "color": "مشکی",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "color": "مشکی",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "color": "مشکی",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "color": "مشکی",
+        "size": "XL",
+        "stock": 5
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 80,
+    "specs": {
+      "جنس": "نخ پنبه",
+      "نوع": "تیشرت",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "شست‌وشو با آب سرد"
+    },
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": true
+  },
+  {
+    "id": "rad-006",
+    "slug": "shadow-zip",
+    "name": "سویشرت زیپ‌دار شَدو",
+    "description": "زیپ سرتاسری و فرم آزاد، پوشیدن این سویشرت روی تیشرت را آسان می‌کند.",
+    "category": "پوشاک مردانه",
+    "subcategory": "هودی و سویشرت",
+    "price": 2190000,
+    "salePrice": 1642000,
+    "brand": "آرک",
+    "images": [
+      "/images/products/20536777.webp",
+      "/images/products/20536778.webp",
+      "/images/products/20536776.webp"
+    ],
+    "colors": [
+      {
+        "name": "مشکی",
+        "hex": "#19191b"
+      },
+      {
+        "name": "ذغالی",
+        "hex": "#454747"
+      }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "variants": [
+      {
+        "color": "مشکی",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "color": "مشکی",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "color": "مشکی",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "color": "مشکی",
+        "size": "XL",
+        "stock": 5
+      },
+      {
+        "color": "ذغالی",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "color": "ذغالی",
+        "size": "M",
+        "stock": 11
+      },
+      {
+        "color": "ذغالی",
+        "size": "L",
+        "stock": 4
+      },
+      {
+        "color": "ذغالی",
+        "size": "XL",
+        "stock": 6
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 97,
+    "specs": {
+      "جنس": "فوتر سبک پنبه‌ای",
+      "نوع": "هودی و سویشرت",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "شست‌وشو با آب سرد"
+    },
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "rad-007",
+    "slug": "cloud-shirt",
+    "name": "پیراهن آزاد کلاود",
+    "description": "پارچه سبک و برش آزاد با شلوارهای راسته و جین ست می‌شود.",
+    "category": "پوشاک زنانه",
+    "subcategory": "پیراهن",
+    "price": 1290000,
+    "salePrice": null,
+    "brand": "فُرم",
+    "images": [
+      "/images/products/7752616.webp",
+      "/images/products/7752615.webp",
+      "/images/products/7752617.webp"
+    ],
+    "colors": [
+      {
+        "name": "سفید",
+        "hex": "#f6f5f2"
+      },
+      {
+        "name": "شیری",
+        "hex": "#e8dfcd"
+      }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "variants": [
+      {
+        "color": "سفید",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "color": "سفید",
+        "size": "M",
+        "stock": 11
+      },
+      {
+        "color": "سفید",
+        "size": "L",
+        "stock": 4
+      },
+      {
+        "color": "سفید",
+        "size": "XL",
+        "stock": 6
+      },
+      {
+        "color": "شیری",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "color": "شیری",
+        "size": "M",
+        "stock": 3
+      },
+      {
+        "color": "شیری",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "color": "شیری",
+        "size": "XL",
+        "stock": 7
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 24,
+    "specs": {
+      "جنس": "پوپلین پنبه‌ای",
+      "نوع": "پیراهن",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "شست‌وشو با آب سرد"
+    },
+    "featured": true,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "rad-008",
+    "slug": "urban-cargo",
+    "name": "شلوار کارگو اربن",
+    "description": "جیب‌های حجیم کناری و دمپای آزاد به این شلوار فرم کارگو می‌دهند.",
+    "category": "پوشاک مردانه",
+    "subcategory": "شلوار",
+    "price": 1850000,
+    "salePrice": 1480000,
+    "brand": "راستین",
+    "images": [
+      "/images/products/19461558.webp",
+      "/images/products/19461556.webp",
+      "/images/products/19461567.webp"
+    ],
+    "colors": [
+      {
+        "name": "ذغالی",
+        "hex": "#454747"
+      },
+      {
+        "name": "مشکی",
+        "hex": "#19191b"
+      }
+    ],
+    "sizes": ["۳۶", "۳۸", "۴۰", "۴۲", "۴۴"],
+    "variants": [
+      {
+        "color": "ذغالی",
+        "size": "۳۶",
+        "stock": 10
+      },
+      {
+        "color": "ذغالی",
+        "size": "۳۸",
+        "stock": 3
+      },
+      {
+        "color": "ذغالی",
+        "size": "۴۰",
+        "stock": 5
+      },
+      {
+        "color": "ذغالی",
+        "size": "۴۲",
+        "stock": 7
+      },
+      {
+        "color": "ذغالی",
+        "size": "۴۴",
+        "stock": 9
+      },
+      {
+        "color": "مشکی",
+        "size": "۳۶",
+        "stock": 11
+      },
+      {
+        "color": "مشکی",
+        "size": "۳۸",
+        "stock": 4
+      },
+      {
+        "color": "مشکی",
+        "size": "۴۰",
+        "stock": 6
+      },
+      {
+        "color": "مشکی",
+        "size": "۴۲",
+        "stock": 8
+      },
+      {
+        "color": "مشکی",
+        "size": "۴۴",
+        "stock": 10
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 41,
+    "specs": {
+      "جنس": "دنیم شسته‌شده",
+      "نوع": "شلوار",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "شست‌وشو با آب سرد"
+    },
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "rad-009",
+    "slug": "signal-tee",
+    "name": "تیشرت چاپ‌دار سیگنال",
+    "description": "طرح کوچک روی سینه با چاپ شاخص پشت لباس کامل می‌شود.",
+    "category": "پوشاک زنانه",
+    "subcategory": "تیشرت",
+    "price": 790000,
+    "salePrice": null,
+    "brand": "نُو",
+    "images": [
+      "/images/products/16048099.webp",
+      "/images/products/16048097.webp",
+      "/images/products/16048098.webp"
+    ],
+    "colors": [
+      {
+        "name": "مشکی",
+        "hex": "#19191b"
+      },
+      {
+        "name": "سبز",
+        "hex": "#52674e"
+      }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "variants": [
+      {
+        "color": "مشکی",
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "color": "مشکی",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "color": "مشکی",
+        "size": "L",
+        "stock": 6
+      },
+      {
+        "color": "مشکی",
+        "size": "XL",
+        "stock": 8
+      },
+      {
+        "color": "سبز",
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "color": "سبز",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "color": "سبز",
+        "size": "L",
+        "stock": 7
+      },
+      {
+        "color": "سبز",
+        "size": "XL",
+        "stock": 9
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 58,
+    "specs": {
+      "جنس": "جرسی پنبه‌ای",
+      "نوع": "تیشرت",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "شست‌وشو با آب سرد"
+    },
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": true
+  },
+  {
+    "id": "rad-010",
+    "slug": "court-high",
+    "name": "کتانی ساق‌دار کورت",
+    "description": "یقه ساق‌دار، بندهای پهن و تکه‌دوزی رنگی از جزئیات این مدل هستند.",
+    "category": "کفش",
+    "subcategory": "کتانی",
+    "price": 3790000,
+    "salePrice": 3222000,
+    "brand": "اُربن",
+    "images": [
+      "/images/products/5710077.webp",
+      "/images/products/5710081.webp",
+      "/images/products/5710082.webp"
+    ],
+    "colors": [
+      {
+        "name": "آبی",
+        "hex": "#5e86a2"
+      },
+      {
+        "name": "قرمز",
+        "hex": "#ab3331"
+      }
+    ],
+    "sizes": ["۳۸", "۳۹", "۴۰", "۴۱", "۴۲", "۴۳"],
+    "variants": [
+      {
+        "color": "آبی",
+        "size": "۳۸",
+        "stock": 3
+      },
+      {
+        "color": "آبی",
+        "size": "۳۹",
+        "stock": 5
+      },
+      {
+        "color": "آبی",
+        "size": "۴۰",
+        "stock": 7
+      },
+      {
+        "color": "آبی",
+        "size": "۴۱",
+        "stock": 9
+      },
+      {
+        "color": "آبی",
+        "size": "۴۲",
+        "stock": 0
+      },
+      {
+        "color": "آبی",
+        "size": "۴۳",
+        "stock": 4
+      },
+      {
+        "color": "قرمز",
+        "size": "۳۸",
+        "stock": 4
+      },
+      {
+        "color": "قرمز",
+        "size": "۳۹",
+        "stock": 6
+      },
+      {
+        "color": "قرمز",
+        "size": "۴۰",
+        "stock": 8
+      },
+      {
+        "color": "قرمز",
+        "size": "۴۱",
+        "stock": 0
+      },
+      {
+        "color": "قرمز",
+        "size": "۴۲",
+        "stock": 3
+      },
+      {
+        "color": "قرمز",
+        "size": "۴۳",
+        "stock": 5
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 75,
+    "specs": {
+      "جنس": "چرم مصنوعی",
+      "نوع": "کتانی",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "با دستمال مرطوب تمیز شود"
+    },
+    "featured": true,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "rad-011",
+    "slug": "city-coat",
+    "name": "پالتو بلند سیتی",
+    "description": "خط مستقیم شانه و قد بلند، این پالتو را برای استایل شهری زمستانی مناسب می‌کند.",
+    "category": "پوشاک مردانه",
+    "subcategory": "کت و کاپشن",
+    "price": 4790000,
+    "salePrice": null,
+    "brand": "آرک",
+    "images": [
+      "/images/products/20406866.webp",
+      "/images/products/20406865.webp",
+      "/images/products/20406867.webp"
+    ],
+    "colors": [
+      {
+        "name": "مشکی",
+        "hex": "#19191b"
+      },
+      {
+        "name": "ذغالی",
+        "hex": "#454747"
+      }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "variants": [
+      {
+        "color": "مشکی",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "color": "مشکی",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "color": "مشکی",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "color": "مشکی",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "color": "ذغالی",
+        "size": "S",
+        "stock": 5
+      },
+      {
+        "color": "ذغالی",
+        "size": "M",
+        "stock": 7
+      },
+      {
+        "color": "ذغالی",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "color": "ذغالی",
+        "size": "XL",
+        "stock": 11
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 92,
+    "specs": {
+      "جنس": "پارچه پشمی ترکیبی",
+      "نوع": "کت و کاپشن",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "خشک‌شویی"
+    },
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "rad-012",
+    "slug": "linen-moss",
+    "name": "رویه کتان ماس",
+    "description": "یقه برگردان و دکمه‌های جلوی این رویه برای لایه‌پوشی پاییزی طراحی شده‌اند.",
+    "category": "پوشاک مردانه",
+    "subcategory": "پیراهن",
+    "price": 1890000,
+    "salePrice": 1701000,
+    "brand": "فُرم",
+    "images": [
+      "/images/products/18036895.webp",
+      "/images/products/18036893.webp",
+      "/images/products/18036897.webp"
+    ],
+    "colors": [
+      {
+        "name": "زیتونی",
+        "hex": "#787b57"
+      },
+      {
+        "name": "بژ",
+        "hex": "#c6b29a"
+      }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "variants": [
+      {
+        "color": "زیتونی",
+        "size": "S",
+        "stock": 5
+      },
+      {
+        "color": "زیتونی",
+        "size": "M",
+        "stock": 7
+      },
+      {
+        "color": "زیتونی",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "color": "زیتونی",
+        "size": "XL",
+        "stock": 11
+      },
+      {
+        "color": "بژ",
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "color": "بژ",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "color": "بژ",
+        "size": "L",
+        "stock": 10
+      },
+      {
+        "color": "بژ",
+        "size": "XL",
+        "stock": 3
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 19,
+    "specs": {
+      "جنس": "کتان کج‌راه",
+      "نوع": "پیراهن",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "شست‌وشو با آب سرد"
+    },
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "rad-013",
+    "slug": "stone-chino",
+    "name": "شلوار کتان استون",
+    "description": "فرم راحت ران و جیب‌های کاربردی برای رفت‌وآمد روزمره فضای کافی می‌دهند.",
+    "category": "پوشاک مردانه",
+    "subcategory": "شلوار",
+    "price": 1450000,
+    "salePrice": 1088000,
+    "brand": "راستین",
+    "images": [
+      "/images/products/21050246.webp",
+      "/images/products/21050244.webp",
+      "/images/products/21050245.webp"
+    ],
+    "colors": [
+      {
+        "name": "خاکی",
+        "hex": "#ac936b"
+      },
+      {
+        "name": "بژ",
+        "hex": "#c6b29a"
+      }
+    ],
+    "sizes": ["۳۶", "۳۸", "۴۰", "۴۲", "۴۴"],
+    "variants": [
+      {
+        "color": "خاکی",
+        "size": "۳۶",
+        "stock": 6
+      },
+      {
+        "color": "خاکی",
+        "size": "۳۸",
+        "stock": 0
+      },
+      {
+        "color": "خاکی",
+        "size": "۴۰",
+        "stock": 10
+      },
+      {
+        "color": "خاکی",
+        "size": "۴۲",
+        "stock": 3
+      },
+      {
+        "color": "خاکی",
+        "size": "۴۴",
+        "stock": 5
+      },
+      {
+        "color": "بژ",
+        "size": "۳۶",
+        "stock": 0
+      },
+      {
+        "color": "بژ",
+        "size": "۳۸",
+        "stock": 9
+      },
+      {
+        "color": "بژ",
+        "size": "۴۰",
+        "stock": 11
+      },
+      {
+        "color": "بژ",
+        "size": "۴۲",
+        "stock": 4
+      },
+      {
+        "color": "بژ",
+        "size": "۴۴",
+        "stock": 6
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 36,
+    "specs": {
+      "جنس": "کتان پنبه‌ای",
+      "نوع": "شلوار",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "شست‌وشو با آب سرد"
+    },
+    "featured": true,
+    "bestSeller": false,
+    "newArrival": true
+  },
+  {
+    "id": "rad-014",
+    "slug": "rib-cardigan",
+    "name": "کاردیگان ریب",
+    "description": "لبه‌های کشباف و دکمه‌های جلو، تنظیم فرم و لایه‌پوشی را آسان می‌کنند.",
+    "category": "پوشاک زنانه",
+    "subcategory": "بافت و پلیور",
+    "price": 1680000,
+    "salePrice": null,
+    "brand": "نُو",
+    "images": [
+      "/images/products/8989555.webp",
+      "/images/products/8989553.webp"
+    ],
+    "colors": [
+      {
+        "name": "بژ",
+        "hex": "#c6b29a"
+      },
+      {
+        "name": "شیری",
+        "hex": "#e8dfcd"
+      }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "variants": [
+      {
+        "color": "بژ",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "color": "بژ",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "color": "بژ",
+        "size": "L",
+        "stock": 11
+      },
+      {
+        "color": "بژ",
+        "size": "XL",
+        "stock": 4
+      },
+      {
+        "color": "شیری",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "color": "شیری",
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "color": "شیری",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "color": "شیری",
+        "size": "XL",
+        "stock": 5
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 53,
+    "specs": {
+      "جنس": "بافت پنبه‌ای",
+      "نوع": "بافت و پلیور",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "شست‌وشو با آب سرد"
+    },
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "rad-015",
+    "slug": "street-blazer",
+    "name": "کت آزاد استریت",
+    "description": "فرم آزاد با آستین بلند، انتخابی برای ترکیب با شلوارهای راسته و کفش تخت است.",
+    "category": "پوشاک زنانه",
+    "subcategory": "کت و کاپشن",
+    "price": 2690000,
+    "salePrice": 2152000,
+    "brand": "اُربن",
+    "images": [
+      "/images/products/7000905.webp",
+      "/images/products/7000904.webp",
+      "/images/products/7000906.webp"
+    ],
+    "colors": [
+      {
+        "name": "مشکی",
+        "hex": "#19191b"
+      },
+      {
+        "name": "ذغالی",
+        "hex": "#454747"
+      }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "variants": [
+      {
+        "color": "مشکی",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "color": "مشکی",
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "color": "مشکی",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "color": "مشکی",
+        "size": "XL",
+        "stock": 5
+      },
+      {
+        "color": "ذغالی",
+        "size": "S",
+        "stock": 9
+      },
+      {
+        "color": "ذغالی",
+        "size": "M",
+        "stock": 11
+      },
+      {
+        "color": "ذغالی",
+        "size": "L",
+        "stock": 4
+      },
+      {
+        "color": "ذغالی",
+        "size": "XL",
+        "stock": 6
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 70,
+    "specs": {
+      "جنس": "فاستونی ترکیبی",
+      "نوع": "کت و کاپشن",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "خشک‌شویی"
+    },
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "rad-016",
+    "slug": "slope-trousers",
+    "name": "شلوار راسته اسلوپ",
+    "description": "برش بلند و ریزش پارچه خطی صاف تا روی کفش ایجاد می‌کنند.",
+    "category": "پوشاک زنانه",
+    "subcategory": "شلوار",
+    "price": 1590000,
+    "salePrice": null,
+    "brand": "آرک",
+    "images": [
+      "/images/products/7000906.webp",
+      "/images/products/7000903.webp",
+      "/images/products/7000905.webp"
+    ],
+    "colors": [
+      {
+        "name": "خاکستری",
+        "hex": "#90918c"
+      },
+      {
+        "name": "مشکی",
+        "hex": "#19191b"
+      }
+    ],
+    "sizes": ["۳۶", "۳۸", "۴۰", "۴۲", "۴۴"],
+    "variants": [
+      {
+        "color": "خاکستری",
+        "size": "۳۶",
+        "stock": 9
+      },
+      {
+        "color": "خاکستری",
+        "size": "۳۸",
+        "stock": 11
+      },
+      {
+        "color": "خاکستری",
+        "size": "۴۰",
+        "stock": 4
+      },
+      {
+        "color": "خاکستری",
+        "size": "۴۲",
+        "stock": 6
+      },
+      {
+        "color": "خاکستری",
+        "size": "۴۴",
+        "stock": 8
+      },
+      {
+        "color": "مشکی",
+        "size": "۳۶",
+        "stock": 10
+      },
+      {
+        "color": "مشکی",
+        "size": "۳۸",
+        "stock": 3
+      },
+      {
+        "color": "مشکی",
+        "size": "۴۰",
+        "stock": 5
+      },
+      {
+        "color": "مشکی",
+        "size": "۴۲",
+        "stock": 7
+      },
+      {
+        "color": "مشکی",
+        "size": "۴۴",
+        "stock": 0
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 87,
+    "specs": {
+      "جنس": "پارچه فاستونی",
+      "نوع": "شلوار",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "شست‌وشو با آب سرد"
+    },
+    "featured": true,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "rad-017",
+    "slug": "core-tee",
+    "name": "تیشرت یقه گرد کور",
+    "description": "برش ساده و یقه گرد با گردنبندهای ظریف یا یک رویه سبک هماهنگ می‌شود.",
+    "category": "پوشاک زنانه",
+    "subcategory": "تیشرت",
+    "price": 650000,
+    "salePrice": 552000,
+    "brand": "فُرم",
+    "images": [
+      "/images/products/16690612.webp",
+      "/images/products/16690613.webp",
+      "/images/products/16690611.webp"
+    ],
+    "colors": [
+      {
+        "name": "ذغالی",
+        "hex": "#454747"
+      },
+      {
+        "name": "مشکی",
+        "hex": "#19191b"
+      }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "variants": [
+      {
+        "color": "ذغالی",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "color": "ذغالی",
+        "size": "M",
+        "stock": 3
+      },
+      {
+        "color": "ذغالی",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "color": "ذغالی",
+        "size": "XL",
+        "stock": 7
+      },
+      {
+        "color": "مشکی",
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "color": "مشکی",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "color": "مشکی",
+        "size": "L",
+        "stock": 6
+      },
+      {
+        "color": "مشکی",
+        "size": "XL",
+        "stock": 0
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 14,
+    "specs": {
+      "جنس": "پنبه شانه‌شده",
+      "نوع": "تیشرت",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "شست‌وشو با آب سرد"
+    },
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": true
+  },
+  {
+    "id": "rad-018",
+    "slug": "track-runner",
+    "name": "کتانی رانر ترک",
+    "description": "رویه مش و زیره منعطف برای پیاده‌روی طولانی و استفاده روزانه طراحی شده‌اند.",
+    "category": "کفش",
+    "subcategory": "کتانی",
+    "price": 2990000,
+    "salePrice": null,
+    "brand": "راستین",
+    "images": [
+      "/images/products/1456733.webp",
+      "/images/products/1456732.webp"
+    ],
+    "colors": [
+      {
+        "name": "سفید",
+        "hex": "#f6f5f2"
+      },
+      {
+        "name": "خاکستری",
+        "hex": "#90918c"
+      }
+    ],
+    "sizes": ["۳۸", "۳۹", "۴۰", "۴۱", "۴۲", "۴۳"],
+    "variants": [
+      {
+        "color": "سفید",
+        "size": "۳۸",
+        "stock": 11
+      },
+      {
+        "color": "سفید",
+        "size": "۳۹",
+        "stock": 4
+      },
+      {
+        "color": "سفید",
+        "size": "۴۰",
+        "stock": 6
+      },
+      {
+        "color": "سفید",
+        "size": "۴۱",
+        "stock": 0
+      },
+      {
+        "color": "سفید",
+        "size": "۴۲",
+        "stock": 10
+      },
+      {
+        "color": "سفید",
+        "size": "۴۳",
+        "stock": 3
+      },
+      {
+        "color": "خاکستری",
+        "size": "۳۸",
+        "stock": 3
+      },
+      {
+        "color": "خاکستری",
+        "size": "۳۹",
+        "stock": 5
+      },
+      {
+        "color": "خاکستری",
+        "size": "۴۰",
+        "stock": 0
+      },
+      {
+        "color": "خاکستری",
+        "size": "۴۱",
+        "stock": 9
+      },
+      {
+        "color": "خاکستری",
+        "size": "۴۲",
+        "stock": 11
+      },
+      {
+        "color": "خاکستری",
+        "size": "۴۳",
+        "stock": 4
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 31,
+    "specs": {
+      "جنس": "مش تنفسی",
+      "نوع": "کتانی",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "با دستمال مرطوب تمیز شود"
+    },
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "rad-019",
+    "slug": "studio-cap",
+    "name": "کلاه نقاب‌دار استودیو",
+    "description": "پنل جلوی گلدوزی‌شده و بند تنظیم پشت برای اندازه‌های مختلف مناسب است.",
+    "category": "اکسسوری",
+    "subcategory": "کلاه",
+    "price": 590000,
+    "salePrice": 531000,
+    "brand": "نُو",
+    "images": [
+      "/images/products/26956139.webp",
+      "/images/products/26956136.webp",
+      "/images/products/26956138.webp"
+    ],
+    "colors": [
+      {
+        "name": "سبز",
+        "hex": "#52674e"
+      },
+      {
+        "name": "خاکستری",
+        "hex": "#90918c"
+      }
+    ],
+    "sizes": ["استاندارد"],
+    "variants": [
+      {
+        "color": "سبز",
+        "size": "استاندارد",
+        "stock": 3
+      },
+      {
+        "color": "خاکستری",
+        "size": "استاندارد",
+        "stock": 4
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 48,
+    "specs": {
+      "جنس": "پنبه و توری",
+      "نوع": "کلاه",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "با دستمال مرطوب تمیز شود"
+    },
+    "featured": true,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "rad-020",
+    "slug": "orbit-glasses",
+    "name": "عینک آفتابی اوربیت",
+    "description": "فریم تیره با دسته‌های صاف و کاور همراه، یک انتخاب مینیمال برای شهر است.",
+    "category": "اکسسوری",
+    "subcategory": "عینک آفتابی",
+    "price": 890000,
+    "salePrice": 668000,
+    "brand": "اُربن",
+    "images": [
+      "/images/products/8104329.webp",
+      "/images/products/8104330.webp",
+      "/images/products/8104328.webp"
+    ],
+    "colors": [
+      {
+        "name": "مشکی",
+        "hex": "#19191b"
+      },
+      {
+        "name": "ذغالی",
+        "hex": "#454747"
+      }
+    ],
+    "sizes": ["استاندارد"],
+    "variants": [
+      {
+        "color": "مشکی",
+        "size": "استاندارد",
+        "stock": 4
+      },
+      {
+        "color": "ذغالی",
+        "size": "استاندارد",
+        "stock": 0
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 65,
+    "specs": {
+      "جنس": "پلی‌کربنات",
+      "نوع": "عینک آفتابی",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "با دستمال مرطوب تمیز شود"
+    },
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "rad-021",
+    "slug": "studio-tote",
+    "name": "کیف دوشی استودیو",
+    "description": "دسته‌های بلند و فضای داخلی جادار امکان حمل دفتر و وسایل روزانه را می‌دهند.",
+    "category": "اکسسوری",
+    "subcategory": "کیف",
+    "price": 1560000,
+    "salePrice": null,
+    "brand": "آرک",
+    "images": [
+      "/images/products/29359829.webp",
+      "/images/products/29359828.webp",
+      "/images/products/29359831.webp"
+    ],
+    "colors": [
+      {
+        "name": "عسلی",
+        "hex": "#ba8248"
+      },
+      {
+        "name": "قهوه‌ای",
+        "hex": "#78503b"
+      }
+    ],
+    "sizes": ["استاندارد"],
+    "variants": [
+      {
+        "color": "عسلی",
+        "size": "استاندارد",
+        "stock": 0
+      },
+      {
+        "color": "قهوه‌ای",
+        "size": "استاندارد",
+        "stock": 6
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 82,
+    "specs": {
+      "جنس": "چرم مصنوعی",
+      "نوع": "کیف",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "با دستمال مرطوب تمیز شود"
+    },
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": true
+  },
+  {
+    "id": "rad-022",
+    "slug": "chelsea-boot",
+    "name": "نیم‌بوت چلسی",
+    "description": "پنل کشی کنار ساق پوشیدن این نیم‌بوت را آسان می‌کند و با شلوار جین هماهنگ است.",
+    "category": "کفش",
+    "subcategory": "بوت و نیم‌بوت",
+    "price": 4190000,
+    "salePrice": 3352000,
+    "brand": "فُرم",
+    "images": [
+      "/images/products/35654955.webp",
+      "/images/products/35654954.webp",
+      "/images/products/35654957.webp"
+    ],
+    "colors": [
+      {
+        "name": "مشکی",
+        "hex": "#19191b"
+      },
+      {
+        "name": "قهوه‌ای",
+        "hex": "#78503b"
+      }
+    ],
+    "sizes": ["۳۸", "۳۹", "۴۰", "۴۱", "۴۲", "۴۳"],
+    "variants": [
+      {
+        "color": "مشکی",
+        "size": "۳۸",
+        "stock": 6
+      },
+      {
+        "color": "مشکی",
+        "size": "۳۹",
+        "stock": 8
+      },
+      {
+        "color": "مشکی",
+        "size": "۴۰",
+        "stock": 10
+      },
+      {
+        "color": "مشکی",
+        "size": "۴۱",
+        "stock": 3
+      },
+      {
+        "color": "مشکی",
+        "size": "۴۲",
+        "stock": 5
+      },
+      {
+        "color": "مشکی",
+        "size": "۴۳",
+        "stock": 7
+      },
+      {
+        "color": "قهوه‌ای",
+        "size": "۳۸",
+        "stock": 7
+      },
+      {
+        "color": "قهوه‌ای",
+        "size": "۳۹",
+        "stock": 9
+      },
+      {
+        "color": "قهوه‌ای",
+        "size": "۴۰",
+        "stock": 11
+      },
+      {
+        "color": "قهوه‌ای",
+        "size": "۴۱",
+        "stock": 4
+      },
+      {
+        "color": "قهوه‌ای",
+        "size": "۴۲",
+        "stock": 6
+      },
+      {
+        "color": "قهوه‌ای",
+        "size": "۴۳",
+        "stock": 0
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 99,
+    "specs": {
+      "جنس": "چرم طبیعی",
+      "نوع": "بوت و نیم‌بوت",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "با دستمال مرطوب تمیز شود"
+    },
+    "featured": true,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "rad-023",
+    "slug": "analog-tee",
+    "name": "تیشرت لانگ آنالوگ",
+    "description": "آستین‌های نزدیک آرنج و قد بلند این مدل برای استایل اورسایز طراحی شده‌اند.",
+    "category": "پوشاک زنانه",
+    "subcategory": "تیشرت",
+    "price": 980000,
+    "salePrice": null,
+    "brand": "راستین",
+    "images": [
+      "/images/products/16048100.webp",
+      "/images/products/16048101.webp"
+    ],
+    "colors": [
+      {
+        "name": "سبز",
+        "hex": "#52674e"
+      },
+      {
+        "name": "مشکی",
+        "hex": "#19191b"
+      }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "variants": [
+      {
+        "color": "سبز",
+        "size": "S",
+        "stock": 7
+      },
+      {
+        "color": "سبز",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "color": "سبز",
+        "size": "L",
+        "stock": 11
+      },
+      {
+        "color": "سبز",
+        "size": "XL",
+        "stock": 4
+      },
+      {
+        "color": "مشکی",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "color": "مشکی",
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "color": "مشکی",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "color": "مشکی",
+        "size": "XL",
+        "stock": 5
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 26,
+    "specs": {
+      "جنس": "پنبه ضخیم",
+      "نوع": "تیشرت",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "شست‌وشو با آب سرد"
+    },
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "rad-024",
+    "slug": "washed-denim",
+    "name": "پیراهن جین واشد",
+    "description": "جیب‌های روی سینه و رنگ شسته‌شده، جزئیات این پیراهن جین روزمره هستند.",
+    "category": "پوشاک مردانه",
+    "subcategory": "پیراهن",
+    "price": 1690000,
+    "salePrice": 1436000,
+    "brand": "نُو",
+    "images": [
+      "/images/products/30133694.webp",
+      "/images/products/30133695.webp",
+      "/images/products/30133696.webp"
+    ],
+    "colors": [
+      {
+        "name": "آبی",
+        "hex": "#5e86a2"
+      },
+      {
+        "name": "سرمه‌ای",
+        "hex": "#253448"
+      }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "variants": [
+      {
+        "color": "آبی",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "color": "آبی",
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "color": "آبی",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "color": "آبی",
+        "size": "XL",
+        "stock": 5
+      },
+      {
+        "color": "سرمه‌ای",
+        "size": "S",
+        "stock": 9
+      },
+      {
+        "color": "سرمه‌ای",
+        "size": "M",
+        "stock": 11
+      },
+      {
+        "color": "سرمه‌ای",
+        "size": "L",
+        "stock": 4
+      },
+      {
+        "color": "سرمه‌ای",
+        "size": "XL",
+        "stock": 0
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 43,
+    "specs": {
+      "جنس": "دنیم سبک",
+      "نوع": "پیراهن",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "شست‌وشو با آب سرد"
+    },
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "rad-025",
+    "slug": "day-shirt",
+    "name": "پیراهن یقه ایستاده دی",
+    "description": "یقه کوتاه ایستاده و دکمه‌های هم‌رنگ ظاهری مرتب برای استفاده روزمره می‌سازند.",
+    "category": "پوشاک مردانه",
+    "subcategory": "پیراهن",
+    "price": 1390000,
+    "salePrice": null,
+    "brand": "اُربن",
+    "images": [
+      "/images/products/5083017.webp",
+      "/images/products/5083015.webp",
+      "/images/products/5083016.webp"
+    ],
+    "colors": [
+      {
+        "name": "سفید",
+        "hex": "#f6f5f2"
+      },
+      {
+        "name": "شیری",
+        "hex": "#e8dfcd"
+      }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "variants": [
+      {
+        "color": "سفید",
+        "size": "S",
+        "stock": 9
+      },
+      {
+        "color": "سفید",
+        "size": "M",
+        "stock": 11
+      },
+      {
+        "color": "سفید",
+        "size": "L",
+        "stock": 4
+      },
+      {
+        "color": "سفید",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "color": "شیری",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "color": "شیری",
+        "size": "M",
+        "stock": 3
+      },
+      {
+        "color": "شیری",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "color": "شیری",
+        "size": "XL",
+        "stock": 7
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 60,
+    "specs": {
+      "جنس": "پنبه لطیف",
+      "نوع": "پیراهن",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "شست‌وشو با آب سرد"
+    },
+    "featured": true,
+    "bestSeller": false,
+    "newArrival": true
+  },
+  {
+    "id": "rad-026",
+    "slug": "station-cargo",
+    "name": "شلوار کارگو استیشن",
+    "description": "جیب‌های جانبی و برش راحت این مدل را برای روزهای پرتحرک کاربردی کرده‌اند.",
+    "category": "پوشاک مردانه",
+    "subcategory": "شلوار",
+    "price": 1980000,
+    "salePrice": 1782000,
+    "brand": "آرک",
+    "images": [
+      "/images/products/17037280.webp",
+      "/images/products/17037281.webp",
+      "/images/products/17037283.webp"
+    ],
+    "colors": [
+      {
+        "name": "مشکی",
+        "hex": "#19191b"
+      },
+      {
+        "name": "زیتونی",
+        "hex": "#787b57"
+      }
+    ],
+    "sizes": ["۳۶", "۳۸", "۴۰", "۴۲", "۴۴"],
+    "variants": [
+      {
+        "color": "مشکی",
+        "size": "۳۶",
+        "stock": 10
+      },
+      {
+        "color": "مشکی",
+        "size": "۳۸",
+        "stock": 3
+      },
+      {
+        "color": "مشکی",
+        "size": "۴۰",
+        "stock": 0
+      },
+      {
+        "color": "مشکی",
+        "size": "۴۲",
+        "stock": 7
+      },
+      {
+        "color": "مشکی",
+        "size": "۴۴",
+        "stock": 9
+      },
+      {
+        "color": "زیتونی",
+        "size": "۳۶",
+        "stock": 11
+      },
+      {
+        "color": "زیتونی",
+        "size": "۳۸",
+        "stock": 0
+      },
+      {
+        "color": "زیتونی",
+        "size": "۴۰",
+        "stock": 6
+      },
+      {
+        "color": "زیتونی",
+        "size": "۴۲",
+        "stock": 8
+      },
+      {
+        "color": "زیتونی",
+        "size": "۴۴",
+        "stock": 10
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 77,
+    "specs": {
+      "جنس": "کتان ضخیم",
+      "نوع": "شلوار",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "شست‌وشو با آب سرد"
+    },
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "rad-027",
+    "slug": "dawn-denim",
+    "name": "کت جین داون",
+    "description": "یقه کلاسیک و بافت مشخص دنیم مناسب لایه‌پوشی در فصل‌های میانی سال است.",
+    "category": "پوشاک مردانه",
+    "subcategory": "کت و کاپشن",
+    "price": 2490000,
+    "salePrice": 1868000,
+    "brand": "فُرم",
+    "images": [
+      "/images/products/1040880.webp",
+      "/images/products/1040881.webp",
+      "/images/products/1040882.webp"
+    ],
+    "colors": [
+      {
+        "name": "آبی",
+        "hex": "#5e86a2"
+      },
+      {
+        "name": "ذغالی",
+        "hex": "#454747"
+      }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "variants": [
+      {
+        "color": "آبی",
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "color": "آبی",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "color": "آبی",
+        "size": "L",
+        "stock": 6
+      },
+      {
+        "color": "آبی",
+        "size": "XL",
+        "stock": 8
+      },
+      {
+        "color": "ذغالی",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "color": "ذغالی",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "color": "ذغالی",
+        "size": "L",
+        "stock": 7
+      },
+      {
+        "color": "ذغالی",
+        "size": "XL",
+        "stock": 9
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 94,
+    "specs": {
+      "جنس": "دنیم پنبه‌ای",
+      "نوع": "کت و کاپشن",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "خشک‌شویی"
+    },
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "rad-028",
+    "slug": "frost-coat",
+    "name": "پالتو فوتر فراست",
+    "description": "شانه‌های افتاده و ساختار نرم پالتو، امکان پوشیدن روی بافت را فراهم می‌کند.",
+    "category": "پوشاک زنانه",
+    "subcategory": "کت و کاپشن",
+    "price": 3890000,
+    "salePrice": null,
+    "brand": "راستین",
+    "images": [
+      "/images/products/35223903.webp",
+      "/images/products/35223902.webp",
+      "/images/products/35223904.webp"
+    ],
+    "colors": [
+      {
+        "name": "خاکستری",
+        "hex": "#90918c"
+      },
+      {
+        "name": "مشکی",
+        "hex": "#19191b"
+      }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "variants": [
+      {
+        "color": "خاکستری",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "color": "خاکستری",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "color": "خاکستری",
+        "size": "L",
+        "stock": 7
+      },
+      {
+        "color": "خاکستری",
+        "size": "XL",
+        "stock": 9
+      },
+      {
+        "color": "مشکی",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "color": "مشکی",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "color": "مشکی",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "color": "مشکی",
+        "size": "XL",
+        "stock": 10
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 21,
+    "specs": {
+      "جنس": "فوتر پشمی",
+      "نوع": "کت و کاپشن",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "خشک‌شویی"
+    },
+    "featured": true,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "rad-029",
+    "slug": "sand-trench",
+    "name": "ترنچ‌کت سند",
+    "description": "یقه برگردان و قد بلند، ترنچ سند را برای روزهای خنک شهری مناسب می‌کند.",
+    "category": "پوشاک زنانه",
+    "subcategory": "کت و کاپشن",
+    "price": 3450000,
+    "salePrice": 2760000,
+    "brand": "نُو",
+    "images": [
+      "/images/products/5646527.webp",
+      "/images/products/5646523.webp",
+      "/images/products/5646524.webp"
+    ],
+    "colors": [
+      {
+        "name": "بژ",
+        "hex": "#c6b29a"
+      },
+      {
+        "name": "خاکی",
+        "hex": "#ac936b"
+      }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "variants": [
+      {
+        "color": "بژ",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "color": "بژ",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "color": "بژ",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "color": "بژ",
+        "size": "XL",
+        "stock": 10
+      },
+      {
+        "color": "خاکی",
+        "size": "S",
+        "stock": 5
+      },
+      {
+        "color": "خاکی",
+        "size": "M",
+        "stock": 7
+      },
+      {
+        "color": "خاکی",
+        "size": "L",
+        "stock": 9
+      },
+      {
+        "color": "خاکی",
+        "size": "XL",
+        "stock": 11
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 38,
+    "specs": {
+      "جنس": "کتان با آستر سبک",
+      "نوع": "کت و کاپشن",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "خشک‌شویی"
+    },
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": true
+  },
+  {
+    "id": "rad-030",
+    "slug": "sand-crossbody",
+    "name": "کیف دستی سَند",
+    "description": "بند بلند و دسته کوتاه این کیف دو روش حمل در اختیار شما می‌گذارند.",
+    "category": "اکسسوری",
+    "subcategory": "کیف",
+    "price": 1290000,
+    "salePrice": null,
+    "brand": "اُربن",
+    "images": [
+      "/images/products/5646526.webp",
+      "/images/products/5646525.webp"
+    ],
+    "colors": [
+      {
+        "name": "عسلی",
+        "hex": "#ba8248"
+      },
+      {
+        "name": "قهوه‌ای",
+        "hex": "#78503b"
+      }
+    ],
+    "sizes": ["استاندارد"],
+    "variants": [
+      {
+        "color": "عسلی",
+        "size": "استاندارد",
+        "stock": 5
+      },
+      {
+        "color": "قهوه‌ای",
+        "size": "استاندارد",
+        "stock": 6
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 55,
+    "specs": {
+      "جنس": "چرم مصنوعی",
+      "نوع": "کیف",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "با دستمال مرطوب تمیز شود"
+    },
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "rad-031",
+    "slug": "line-jeans",
+    "name": "شلوار جین لاین",
+    "description": "دمپای آزاد و رنگ آبی روشن با نیم‌بوت یا کتانی ساده هماهنگ می‌شوند.",
+    "category": "پوشاک زنانه",
+    "subcategory": "شلوار",
+    "price": 1650000,
+    "salePrice": 1402000,
+    "brand": "آرک",
+    "images": [
+      "/images/products/5646524.webp",
+      "/images/products/5646527.webp"
+    ],
+    "colors": [
+      {
+        "name": "آبی",
+        "hex": "#5e86a2"
+      },
+      {
+        "name": "سرمه‌ای",
+        "hex": "#253448"
+      }
+    ],
+    "sizes": ["۳۶", "۳۸", "۴۰", "۴۲", "۴۴"],
+    "variants": [
+      {
+        "color": "آبی",
+        "size": "۳۶",
+        "stock": 6
+      },
+      {
+        "color": "آبی",
+        "size": "۳۸",
+        "stock": 8
+      },
+      {
+        "color": "آبی",
+        "size": "۴۰",
+        "stock": 10
+      },
+      {
+        "color": "آبی",
+        "size": "۴۲",
+        "stock": 3
+      },
+      {
+        "color": "آبی",
+        "size": "۴۴",
+        "stock": 0
+      },
+      {
+        "color": "سرمه‌ای",
+        "size": "۳۶",
+        "stock": 7
+      },
+      {
+        "color": "سرمه‌ای",
+        "size": "۳۸",
+        "stock": 9
+      },
+      {
+        "color": "سرمه‌ای",
+        "size": "۴۰",
+        "stock": 11
+      },
+      {
+        "color": "سرمه‌ای",
+        "size": "۴۲",
+        "stock": 0
+      },
+      {
+        "color": "سرمه‌ای",
+        "size": "۴۴",
+        "stock": 6
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 72,
+    "specs": {
+      "جنس": "دنیم پنبه‌ای",
+      "نوع": "شلوار",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "شست‌وشو با آب سرد"
+    },
+    "featured": true,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "rad-032",
+    "slug": "night-cap",
+    "name": "کلاه چرمی نایت",
+    "description": "لبه کوتاه و بافت براق، جلوه‌ای شاخص به پوشش‌های ساده می‌دهند.",
+    "category": "اکسسوری",
+    "subcategory": "کلاه",
+    "price": 690000,
+    "salePrice": null,
+    "brand": "فُرم",
+    "images": [
+      "/images/products/11293944.webp",
+      "/images/products/11293945.webp",
+      "/images/products/11293947.webp"
+    ],
+    "colors": [
+      {
+        "name": "مشکی",
+        "hex": "#19191b"
+      },
+      {
+        "name": "قهوه‌ای",
+        "hex": "#78503b"
+      }
+    ],
+    "sizes": ["استاندارد"],
+    "variants": [
+      {
+        "color": "مشکی",
+        "size": "استاندارد",
+        "stock": 7
+      },
+      {
+        "color": "قهوه‌ای",
+        "size": "استاندارد",
+        "stock": 8
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 89,
+    "specs": {
+      "جنس": "چرم مصنوعی",
+      "نوع": "کلاه",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "با دستمال مرطوب تمیز شود"
+    },
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "rad-033",
+    "slug": "bucket-base",
+    "name": "کلاه باکت بیس",
+    "description": "نقاب دور تا دور و فرم نرم، این کلاه را به همراهی سبک برای روزهای آفتابی تبدیل می‌کند.",
+    "category": "اکسسوری",
+    "subcategory": "کلاه",
+    "price": 550000,
+    "salePrice": 495000,
+    "brand": "راستین",
+    "images": [
+      "/images/products/8346053.webp",
+      "/images/products/8346052.webp",
+      "/images/products/8346054.webp"
+    ],
+    "colors": [
+      {
+        "name": "مشکی",
+        "hex": "#19191b"
+      },
+      {
+        "name": "خاکی",
+        "hex": "#ac936b"
+      }
+    ],
+    "sizes": ["استاندارد"],
+    "variants": [
+      {
+        "color": "مشکی",
+        "size": "استاندارد",
+        "stock": 8
+      },
+      {
+        "color": "خاکی",
+        "size": "استاندارد",
+        "stock": 9
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 16,
+    "specs": {
+      "جنس": "کتان ضخیم",
+      "نوع": "کلاه",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "با دستمال مرطوب تمیز شود"
+    },
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": true
+  },
+  {
+    "id": "rad-034",
+    "slug": "green-loop",
+    "name": "پلیور یقه گرد لوپ",
+    "description": "بافت ساده، یقه گرد و سرآستین کشی این پلیور با شلوارهای کتان روشن هماهنگ است.",
+    "category": "پوشاک مردانه",
+    "subcategory": "بافت و پلیور",
+    "price": 1450000,
+    "salePrice": 1088000,
+    "brand": "نُو",
+    "images": [
+      "/images/products/21050245.webp",
+      "/images/products/21050246.webp"
+    ],
+    "colors": [
+      {
+        "name": "سبز",
+        "hex": "#52674e"
+      },
+      {
+        "name": "زیتونی",
+        "hex": "#787b57"
+      }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "variants": [
+      {
+        "color": "سبز",
+        "size": "S",
+        "stock": 9
+      },
+      {
+        "color": "سبز",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "color": "سبز",
+        "size": "L",
+        "stock": 4
+      },
+      {
+        "color": "سبز",
+        "size": "XL",
+        "stock": 6
+      },
+      {
+        "color": "زیتونی",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "color": "زیتونی",
+        "size": "M",
+        "stock": 3
+      },
+      {
+        "color": "زیتونی",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "color": "زیتونی",
+        "size": "XL",
+        "stock": 7
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 33,
+    "specs": {
+      "جنس": "بافت پنبه‌ای",
+      "نوع": "بافت و پلیور",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "شست‌وشو با آب سرد"
+    },
+    "featured": true,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "rad-035",
+    "slug": "olive-knit",
+    "name": "بلوز بافت الیو",
+    "description": "بافت سبک با یقه باز و قد کوتاه برای ترکیب با شلوار فاق‌بلند مناسب است.",
+    "category": "پوشاک زنانه",
+    "subcategory": "بافت و پلیور",
+    "price": 1250000,
+    "salePrice": null,
+    "brand": "اُربن",
+    "images": [
+      "/images/products/12811535.webp",
+      "/images/products/12811534.webp",
+      "/images/products/12811533.webp"
+    ],
+    "colors": [
+      {
+        "name": "زیتونی",
+        "hex": "#787b57"
+      },
+      {
+        "name": "بژ",
+        "hex": "#c6b29a"
+      }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "variants": [
+      {
+        "color": "زیتونی",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "color": "زیتونی",
+        "size": "M",
+        "stock": 3
+      },
+      {
+        "color": "زیتونی",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "color": "زیتونی",
+        "size": "XL",
+        "stock": 7
+      },
+      {
+        "color": "بژ",
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "color": "بژ",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "color": "بژ",
+        "size": "L",
+        "stock": 6
+      },
+      {
+        "color": "بژ",
+        "size": "XL",
+        "stock": 8
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 50,
+    "specs": {
+      "جنس": "پنبه و ویسکوز",
+      "نوع": "بافت و پلیور",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "شست‌وشو با آب سرد"
+    },
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "rad-036",
+    "slug": "ivory-jeans",
+    "name": "شلوار جین آیوری",
+    "description": "دوخت مشخص و رنگ روشن این جین در کنار بافت‌های حجیم جلوه دارد.",
+    "category": "پوشاک زنانه",
+    "subcategory": "شلوار",
+    "price": 1690000,
+    "salePrice": 1352000,
+    "brand": "آرک",
+    "images": [
+      "/images/products/7760232.webp",
+      "/images/products/7760235.webp"
+    ],
+    "colors": [
+      {
+        "name": "سفید",
+        "hex": "#f6f5f2"
+      },
+      {
+        "name": "شیری",
+        "hex": "#e8dfcd"
+      }
+    ],
+    "sizes": ["۳۶", "۳۸", "۴۰", "۴۲", "۴۴"],
+    "variants": [
+      {
+        "color": "سفید",
+        "size": "۳۶",
+        "stock": 11
+      },
+      {
+        "color": "سفید",
+        "size": "۳۸",
+        "stock": 4
+      },
+      {
+        "color": "سفید",
+        "size": "۴۰",
+        "stock": 6
+      },
+      {
+        "color": "سفید",
+        "size": "۴۲",
+        "stock": 8
+      },
+      {
+        "color": "سفید",
+        "size": "۴۴",
+        "stock": 10
+      },
+      {
+        "color": "شیری",
+        "size": "۳۶",
+        "stock": 3
+      },
+      {
+        "color": "شیری",
+        "size": "۳۸",
+        "stock": 5
+      },
+      {
+        "color": "شیری",
+        "size": "۴۰",
+        "stock": 7
+      },
+      {
+        "color": "شیری",
+        "size": "۴۲",
+        "stock": 9
+      },
+      {
+        "color": "شیری",
+        "size": "۴۴",
+        "stock": 11
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 67,
+    "specs": {
+      "جنس": "دنیم پنبه‌ای",
+      "نوع": "شلوار",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "شست‌وشو با آب سرد"
+    },
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "rad-037",
+    "slug": "stride-retro",
+    "name": "کتانی رترو استراید",
+    "description": "ترکیب زیره رنگی و رویه چندتکه، حال‌وهوای کفش‌های ورزشی قدیمی را دارد.",
+    "category": "کفش",
+    "subcategory": "کتانی",
+    "price": 3290000,
+    "salePrice": null,
+    "brand": "فُرم",
+    "images": [
+      "/images/products/2759779.webp",
+      "/images/products/2759780.webp"
+    ],
+    "colors": [
+      {
+        "name": "سفید",
+        "hex": "#f6f5f2"
+      },
+      {
+        "name": "قرمز",
+        "hex": "#ab3331"
+      }
+    ],
+    "sizes": ["۳۸", "۳۹", "۴۰", "۴۱", "۴۲", "۴۳"],
+    "variants": [
+      {
+        "color": "سفید",
+        "size": "۳۸",
+        "stock": 3
+      },
+      {
+        "color": "سفید",
+        "size": "۳۹",
+        "stock": 5
+      },
+      {
+        "color": "سفید",
+        "size": "۴۰",
+        "stock": 7
+      },
+      {
+        "color": "سفید",
+        "size": "۴۱",
+        "stock": 9
+      },
+      {
+        "color": "سفید",
+        "size": "۴۲",
+        "stock": 11
+      },
+      {
+        "color": "سفید",
+        "size": "۴۳",
+        "stock": 0
+      },
+      {
+        "color": "قرمز",
+        "size": "۳۸",
+        "stock": 4
+      },
+      {
+        "color": "قرمز",
+        "size": "۳۹",
+        "stock": 6
+      },
+      {
+        "color": "قرمز",
+        "size": "۴۰",
+        "stock": 8
+      },
+      {
+        "color": "قرمز",
+        "size": "۴۱",
+        "stock": 10
+      },
+      {
+        "color": "قرمز",
+        "size": "۴۲",
+        "stock": 0
+      },
+      {
+        "color": "قرمز",
+        "size": "۴۳",
+        "stock": 5
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 84,
+    "specs": {
+      "جنس": "چرم مصنوعی و پارچه",
+      "نوع": "کتانی",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "با دستمال مرطوب تمیز شود"
+    },
+    "featured": true,
+    "bestSeller": false,
+    "newArrival": true
+  },
+  {
+    "id": "rad-038",
+    "slug": "mono-sneaker",
+    "name": "کتانی بنددار مونو",
+    "description": "رویه روشن و جزئیات تیره برای ترکیب با جین و پوشاک ورزشی مناسب‌اند.",
+    "category": "کفش",
+    "subcategory": "کتانی",
+    "price": 2790000,
+    "salePrice": 2372000,
+    "brand": "راستین",
+    "images": [
+      "/images/products/11324547.webp",
+      "/images/products/11324546.webp",
+      "/images/products/11324548.webp"
+    ],
+    "colors": [
+      {
+        "name": "سفید",
+        "hex": "#f6f5f2"
+      },
+      {
+        "name": "خاکستری",
+        "hex": "#90918c"
+      }
+    ],
+    "sizes": ["۳۸", "۳۹", "۴۰", "۴۱", "۴۲", "۴۳"],
+    "variants": [
+      {
+        "color": "سفید",
+        "size": "۳۸",
+        "stock": 4
+      },
+      {
+        "color": "سفید",
+        "size": "۳۹",
+        "stock": 6
+      },
+      {
+        "color": "سفید",
+        "size": "۴۰",
+        "stock": 8
+      },
+      {
+        "color": "سفید",
+        "size": "۴۱",
+        "stock": 10
+      },
+      {
+        "color": "سفید",
+        "size": "۴۲",
+        "stock": 0
+      },
+      {
+        "color": "سفید",
+        "size": "۴۳",
+        "stock": 5
+      },
+      {
+        "color": "خاکستری",
+        "size": "۳۸",
+        "stock": 5
+      },
+      {
+        "color": "خاکستری",
+        "size": "۳۹",
+        "stock": 7
+      },
+      {
+        "color": "خاکستری",
+        "size": "۴۰",
+        "stock": 9
+      },
+      {
+        "color": "خاکستری",
+        "size": "۴۱",
+        "stock": 0
+      },
+      {
+        "color": "خاکستری",
+        "size": "۴۲",
+        "stock": 4
+      },
+      {
+        "color": "خاکستری",
+        "size": "۴۳",
+        "stock": 6
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 101,
+    "specs": {
+      "جنس": "چرم مصنوعی",
+      "نوع": "کتانی",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "با دستمال مرطوب تمیز شود"
+    },
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "rad-039",
+    "slug": "derby-leather",
+    "name": "کفش بنددار دِربی",
+    "description": "پنجه گرد و بندهای ظریف، این کفش را با شلوار پارچه‌ای یا کتان هماهنگ می‌کنند.",
+    "category": "کفش",
+    "subcategory": "کفش رسمی",
+    "price": 3690000,
+    "salePrice": null,
+    "brand": "نُو",
+    "images": [
+      "/images/products/15059774.webp",
+      "/images/products/15059775.webp"
+    ],
+    "colors": [
+      {
+        "name": "قهوه‌ای",
+        "hex": "#78503b"
+      },
+      {
+        "name": "زرشکی",
+        "hex": "#803843"
+      }
+    ],
+    "sizes": ["۳۸", "۳۹", "۴۰", "۴۱", "۴۲", "۴۳"],
+    "variants": [
+      {
+        "color": "قهوه‌ای",
+        "size": "۳۸",
+        "stock": 5
+      },
+      {
+        "color": "قهوه‌ای",
+        "size": "۳۹",
+        "stock": 7
+      },
+      {
+        "color": "قهوه‌ای",
+        "size": "۴۰",
+        "stock": 9
+      },
+      {
+        "color": "قهوه‌ای",
+        "size": "۴۱",
+        "stock": 0
+      },
+      {
+        "color": "قهوه‌ای",
+        "size": "۴۲",
+        "stock": 4
+      },
+      {
+        "color": "قهوه‌ای",
+        "size": "۴۳",
+        "stock": 6
+      },
+      {
+        "color": "زرشکی",
+        "size": "۳۸",
+        "stock": 6
+      },
+      {
+        "color": "زرشکی",
+        "size": "۳۹",
+        "stock": 8
+      },
+      {
+        "color": "زرشکی",
+        "size": "۴۰",
+        "stock": 0
+      },
+      {
+        "color": "زرشکی",
+        "size": "۴۱",
+        "stock": 3
+      },
+      {
+        "color": "زرشکی",
+        "size": "۴۲",
+        "stock": 5
+      },
+      {
+        "color": "زرشکی",
+        "size": "۴۳",
+        "stock": 7
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 28,
+    "specs": {
+      "جنس": "چرم طبیعی",
+      "نوع": "کفش رسمی",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "با دستمال مرطوب تمیز شود"
+    },
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "rad-040",
+    "slug": "frame-jacket",
+    "name": "کاپشن شهری فریم",
+    "description": "خطوط آبی روی پارچه تیره و برش راحت، هویت این کاپشن خیابانی هستند.",
+    "category": "پوشاک مردانه",
+    "subcategory": "کت و کاپشن",
+    "price": 2850000,
+    "salePrice": 2565000,
+    "brand": "اُربن",
+    "images": [
+      "/images/products/10353643.webp",
+      "/images/products/10353644.webp"
+    ],
+    "colors": [
+      {
+        "name": "مشکی",
+        "hex": "#19191b"
+      },
+      {
+        "name": "سرمه‌ای",
+        "hex": "#253448"
+      }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "variants": [
+      {
+        "color": "مشکی",
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "color": "مشکی",
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "color": "مشکی",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "color": "مشکی",
+        "size": "XL",
+        "stock": 3
+      },
+      {
+        "color": "سرمه‌ای",
+        "size": "S",
+        "stock": 7
+      },
+      {
+        "color": "سرمه‌ای",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "color": "سرمه‌ای",
+        "size": "L",
+        "stock": 11
+      },
+      {
+        "color": "سرمه‌ای",
+        "size": "XL",
+        "stock": 4
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 45,
+    "specs": {
+      "جنس": "پارچه شمعی آستر‌دار",
+      "نوع": "کت و کاپشن",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "خشک‌شویی"
+    },
+    "featured": true,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "rad-041",
+    "slug": "city-jogger",
+    "name": "شلوار جاگر سیتی",
+    "description": "فرم راحت و دمپای جمع‌شونده به این شلوار آزادی حرکت می‌دهند.",
+    "category": "پوشاک زنانه",
+    "subcategory": "شلوار",
+    "price": 1190000,
+    "salePrice": 892000,
+    "brand": "آرک",
+    "images": [
+      "/images/products/4052283.webp",
+      "/images/products/4052281.webp",
+      "/images/products/4052282.webp"
+    ],
+    "colors": [
+      {
+        "name": "خاکستری",
+        "hex": "#90918c"
+      },
+      {
+        "name": "ذغالی",
+        "hex": "#454747"
+      }
+    ],
+    "sizes": ["۳۶", "۳۸", "۴۰", "۴۲", "۴۴"],
+    "variants": [
+      {
+        "color": "خاکستری",
+        "size": "۳۶",
+        "stock": 7
+      },
+      {
+        "color": "خاکستری",
+        "size": "۳۸",
+        "stock": 0
+      },
+      {
+        "color": "خاکستری",
+        "size": "۴۰",
+        "stock": 11
+      },
+      {
+        "color": "خاکستری",
+        "size": "۴۲",
+        "stock": 4
+      },
+      {
+        "color": "خاکستری",
+        "size": "۴۴",
+        "stock": 6
+      },
+      {
+        "color": "ذغالی",
+        "size": "۳۶",
+        "stock": 0
+      },
+      {
+        "color": "ذغالی",
+        "size": "۳۸",
+        "stock": 10
+      },
+      {
+        "color": "ذغالی",
+        "size": "۴۰",
+        "stock": 3
+      },
+      {
+        "color": "ذغالی",
+        "size": "۴۲",
+        "stock": 5
+      },
+      {
+        "color": "ذغالی",
+        "size": "۴۴",
+        "stock": 7
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 62,
+    "specs": {
+      "جنس": "تریکوی پنبه‌ای",
+      "نوع": "شلوار",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "شست‌وشو با آب سرد"
+    },
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": true
+  },
+  {
+    "id": "rad-042",
+    "slug": "track-jacket",
+    "name": "کت کوتاه ترک",
+    "description": "برش کوتاه و خطوط صاف این کت با تیشرت ساده و شلوار آزاد ترکیب می‌شوند.",
+    "category": "پوشاک زنانه",
+    "subcategory": "کت و کاپشن",
+    "price": 2650000,
+    "salePrice": null,
+    "brand": "فُرم",
+    "images": [
+      "/images/products/4052280.webp",
+      "/images/products/4052283.webp"
+    ],
+    "colors": [
+      {
+        "name": "مشکی",
+        "hex": "#19191b"
+      },
+      {
+        "name": "قهوه‌ای",
+        "hex": "#78503b"
+      }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "variants": [
+      {
+        "color": "مشکی",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "color": "مشکی",
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "color": "مشکی",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "color": "مشکی",
+        "size": "XL",
+        "stock": 5
+      },
+      {
+        "color": "قهوه‌ای",
+        "size": "S",
+        "stock": 9
+      },
+      {
+        "color": "قهوه‌ای",
+        "size": "M",
+        "stock": 11
+      },
+      {
+        "color": "قهوه‌ای",
+        "size": "L",
+        "stock": 4
+      },
+      {
+        "color": "قهوه‌ای",
+        "size": "XL",
+        "stock": 6
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 79,
+    "specs": {
+      "جنس": "چرم مصنوعی",
+      "نوع": "کت و کاپشن",
+      "کاربرد": "روزمره و شهری",
+      "مراقبت": "خشک‌شویی"
+    },
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": false
+  }
+]
