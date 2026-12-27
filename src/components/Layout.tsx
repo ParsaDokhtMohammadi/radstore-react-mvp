@@ -16,12 +16,13 @@ import {
   X,
   ChevronDown,
   ArrowLeft,
-  GitFork,
+  Globe,
   Send,
 } from 'lucide-react'
 import { toast } from 'react-toastify'
-import { Brand, disclaimer } from './UI'
+import { Brand } from './UI'
 import { useShop, number } from '../services/store'
+const developerUrl = 'https://parsaweb.vercel.app'
 const links = [
   ['صفحه اصلی', '/'],
   ['فروشگاه', '/shop'],
@@ -70,7 +71,6 @@ export default function Layout() {
     ))
   return (
     <>
-      <div className="disclaimer">{disclaimer}</div>
       <header>
         <div className="wrap head">
           <div className="brand-group">
@@ -120,12 +120,12 @@ export default function Layout() {
             </p>
             <div className="social">
               <a
-                href="https://github.com/ParsaDokhtMohammadi"
-                aria-label="گیت‌هاب توسعه‌دهنده"
+                href={developerUrl}
+                aria-label="وب‌سایت توسعه‌دهنده"
                 target="_blank"
                 rel="noreferrer"
               >
-                <GitFork />
+                <Globe />
               </a>
               <Link to="/contact" aria-label="فرم تماس با راد">
                 <Send />
@@ -166,7 +166,7 @@ export default function Layout() {
                 update((d) => {
                   d.subscriptions.push(n)
                 })
-                toast.success('عضویت آزمایشی شما ثبت شد')
+                toast.success('ایمیل شما ثبت شد')
                 E('')
               }}
             >
@@ -185,11 +185,10 @@ export default function Layout() {
           </div>
         </div>
         <div className="wrap footnote">
-          <small>{disclaimer}</small>
           <span>
             طراحی و توسعه توسط{' '}
             <a
-              href="https://github.com/ParsaDokhtMohammadi"
+              href={developerUrl}
               target="_blank"
               rel="noreferrer"
             >

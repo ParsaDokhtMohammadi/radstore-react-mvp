@@ -18,7 +18,7 @@ test('guest cart, address entry, both payment options and order persistence', as
   await page.getByRole('button', { name: 'کاهش تعداد' }).click()
   await page.getByRole('link', { name: 'ادامه و تسویه حساب' }).click()
   await expect(page).toHaveURL(/login\?next=/)
-  await page.getByRole('button', { name: 'ورود با حساب نمایشی' }).click()
+  await page.getByRole('button', { name: 'ورود سریع' }).click()
   await expect(page).toHaveURL(/checkout/)
   await page.getByRole('button', { name: 'افزودن آدرس جدید' }).click()
   for (const [label, value] of [
@@ -36,7 +36,7 @@ test('guest cart, address entry, both payment options and order persistence', as
   await page.getByRole('radio', { name: /ترب‌پی/ }).check()
   await page.getByRole('radio', { name: /ارسال سریع/ }).check()
   await page.getByRole('button', { name: 'بازبینی سفارش' }).click()
-  await page.getByRole('button', { name: 'تأیید خرید آزمایشی' }).click()
+  await page.getByRole('button', { name: 'تأیید سفارش' }).click()
   await expect(
     page.getByRole('heading', { name: 'سفارش شما ثبت شد' }),
   ).toBeVisible()
@@ -82,7 +82,7 @@ test('guest cart, address entry, both payment options and order persistence', as
   await expect(
     page.getByText('کد اشتباه است یا اعتبار آن پایان یافته است'),
   ).toBeVisible()
-  const code = (await page.getByText(/کد ورود آزمایشی:/).innerText()).match(
+  const code = (await page.getByText(/کد ورود:/).innerText()).match(
     /\d{6}/,
   )![0]
   await page.getByLabel('رقم ۱', { exact: true }).fill(code)

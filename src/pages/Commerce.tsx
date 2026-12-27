@@ -149,7 +149,6 @@ export default function Commerce({ checkout = false }: { checkout?: boolean }) {
                 <h2>
                   <Wallet /> روش پرداخت
                 </h2>
-                <p>این خرید آزمایشی است و هیچ مبلغی پرداخت نمی‌شود.</p>
                 <div className="two">
                   {methods.map((m) => (
                     <label
@@ -255,7 +254,7 @@ export default function Commerce({ checkout = false }: { checkout?: boolean }) {
               </div>
             ))}
             <h3>مبلغ نهایی {money(paid + shipping)}</h3>
-            <small>پرداخت و ارسال سفارش کاملاً شبیه‌سازی می‌شوند.</small>
+            <small>پیش از تأیید، اقلام سفارش و آدرس را بررسی کنید.</small>
             <button
               className="btn red"
               onClick={async () => {
@@ -269,7 +268,7 @@ export default function Commerce({ checkout = false }: { checkout?: boolean }) {
                 }
               }}
             >
-              <Check size={17} /> تأیید خرید آزمایشی
+              <Check size={17} /> تأیید سفارش
             </button>
           </div>
         </Modal>

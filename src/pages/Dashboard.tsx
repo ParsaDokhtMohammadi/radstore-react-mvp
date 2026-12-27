@@ -90,7 +90,7 @@ export function OrderDetail({
   return (
     <div className="wrap page narrow">
       <div className="eyebrow">
-        <CheckCircle2 /> {confirmation ? 'خرید آزمایشی موفق' : 'پیگیری سفارش'}
+        <CheckCircle2 /> {confirmation ? 'سفارش با موفقیت ثبت شد' : 'پیگیری سفارش'}
       </div>
       <h1>{confirmation ? 'سفارش شما ثبت شد' : 'جزئیات سفارش'}</h1>
       <div className="box stack">
@@ -207,7 +207,7 @@ export default function Dashboard() {
           {u.id === 'demo' && (
             <button onClick={() => M('reset')}>
               <RotateCcw size={17} />
-              بازنشانی داده‌های نمایشی
+              بازنشانی داده‌های فروشگاه
             </button>
           )}
         </aside>
@@ -273,13 +273,13 @@ export default function Dashboard() {
                 <div className="box" key={o.id}>
                   <div className="row">
                     <h3>{money(o.total)}</h3>
-                    <b>موفق · آزمایشی</b>
+                    <b>موفق</b>
                   </div>
                   <p>
                     {date(o.date)} · {o.method}
                   </p>
                   <small>
-                    شناسه تراکنش <bdi>{o.transaction}</bdi>
+                    شناسه تراکنش <bdi>{o.transaction.replace(/^DEMO-/, 'RAD-')}</bdi>
                   </small>
                   <Link className="textlink" to={'/dashboard/orders/' + o.id}>
                     سفارش {o.id}

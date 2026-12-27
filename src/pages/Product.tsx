@@ -204,7 +204,7 @@ function Detail({ p }: { p: (typeof products)[number] }) {
             const r = reviews[(products.indexOf(p) + offset) % reviews.length]
             return (
               <div className="review" key={r.name}>
-                <b>{r.name} · دیدگاه نمونه</b>
+                <b>{r.name}</b>
                 <p>{r.text}</p>
               </div>
             )

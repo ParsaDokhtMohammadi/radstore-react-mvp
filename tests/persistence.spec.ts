@@ -29,7 +29,7 @@ test('OTP expiry, resend and Persian digits', async ({ page }) => {
   await page.clock.install()
   await page.getByLabel('شماره موبایل').fill('+۹۸۹۱۲۱۲۳۴۵۶۷')
   await page.getByRole('button', { name: 'دریافت کد ورود' }).click()
-  const old = (await page.getByText(/کد ورود آزمایشی:/).innerText()).match(
+  const old = (await page.getByText(/کد ورود:/).innerText()).match(
     /\d{6}/,
   )![0]
   await page.clock.fastForward(121000)
@@ -41,7 +41,7 @@ test('OTP expiry, resend and Persian digits', async ({ page }) => {
   await page.getByRole('button', { name: /ارسال مجدد/ }).click()
   const code = (
     await page
-      .getByText(/کد ورود آزمایشی:/)
+      .getByText(/کد ورود:/)
       .last()
       .innerText()
   ).match(/\d{6}/)![0]

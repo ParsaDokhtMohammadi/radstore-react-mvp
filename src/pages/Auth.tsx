@@ -36,7 +36,7 @@ export default function Auth() {
     H({ code, start })
     T(start)
     V(Array(6).fill(''))
-    toast.info('کد ورود آزمایشی: ' + code, { autoClose: 20000 })
+    toast.info('کد ورود: ' + code, { autoClose: 20000 })
   }
   function login(demo: boolean) {
     if (
@@ -162,11 +162,10 @@ export default function Auth() {
         </form>
         <hr />
         <button className="btn wide" onClick={() => login(true)}>
-          ورود با حساب نمایشی
+          ورود سریع
         </button>
         <small>
-          ورود شبیه‌سازی شده است. کد داخل سایت نمایش داده می‌شود و پیامکی ارسال
-          نمی‌شود.
+          کد ورود را در همین صفحه می‌بینی.
         </small>
       </section>
     </div>

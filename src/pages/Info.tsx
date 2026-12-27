@@ -13,7 +13,7 @@ export default function Info({ contact = false }: { contact?: boolean }) {
           onSubmit={(e) => {
             e.preventDefault()
             e.currentTarget.reset()
-            toast.success('پیام شما به‌صورت آزمایشی ثبت شد')
+            toast.success('فرم تکمیل شد')
           }}
         >
           <p>
@@ -31,7 +31,6 @@ export default function Info({ contact = false }: { contact?: boolean }) {
             پیام شما
             <textarea required rows={5} />
           </label>
-          <small>این فرم برای نمایش تجربه ارسال پیام طراحی شده است.</small>
           <button className="btn red">ثبت پیام</button>
         </form>
       ) : (
@@ -46,11 +45,6 @@ export default function Info({ contact = false }: { contact?: boolean }) {
             راد استور با تمرکز بر پوشاک روزمره، کتانی و استایل خیابانی طراحی شده
             است. در این فروشگاه می‌توانی کالکشن‌ها را مرور کنی و رنگ و سایز
             مناسب خودت را پیدا کنی.
-          </p>
-          <p>
-            این فروشگاه یک نمونه‌کار فرانت‌اند است. حساب کاربری، موجودی و
-            سفارش‌ها در مرورگر خودت نگهداری می‌شوند و تمام مراحل خرید آزمایشی
-            هستند.
           </p>
           <Link className="btn" to="/shop">
             مشاهده کالکشن‌ها
