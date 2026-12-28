@@ -22,7 +22,7 @@ import {
 import { toast } from 'react-toastify'
 import { Brand } from './UI'
 import { useShop, number } from '../services/store'
-const developerUrl = 'https://parsaweb.vercel.app'
+const developerUrl = 'https://www.parsadm.ir'
 const links = [
   ['صفحه اصلی', '/'],
   ['فروشگاه', '/shop'],
