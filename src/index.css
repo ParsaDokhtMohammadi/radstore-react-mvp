@@ -177,6 +177,59 @@ header {
   position: relative;
   gap: 5px;
 }
+.category-menu summary {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  list-style: none;
+}
+.category-menu summary::-webkit-details-marker {
+  display: none;
+}
+.category-menu[open] summary,
+.category-menu summary:hover,
+.category-menu a:hover {
+  color: var(--red);
+}
+.category-menu[open] svg {
+  transform: rotate(180deg);
+}
+.category-menu > div {
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--panel);
+}
+.category-menu a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 12px;
+  border-radius: 6px;
+}
+.category-menu a:hover,
+.category-menu a:focus-visible {
+  background: #ffffff0a;
+}
+.desktop-nav .category-menu {
+  position: relative;
+  height: 100%;
+  z-index: 5;
+}
+.desktop-nav .category-menu summary {
+  height: 100%;
+}
+.desktop-nav .category-menu > div {
+  position: absolute;
+  inset-block-start: calc(100% - 8px);
+  inset-inline-start: -12px;
+  width: 190px;
+  box-shadow: 0 12px 28px #0008;
+}
+.stack .category-menu > div {
+  margin-top: 10px;
+}
 .desktop-nav .selected:after {
   content: '';
   position: absolute;

@@ -1,12 +1,12 @@
-import { Modal } from './ModalHost'
-import { useEffect, useState } from 'react'
+import { Modal } from "./ModalHost";
+import { useEffect, useRef, useState } from "react";
 import {
   Link,
   NavLink,
   Outlet,
   useLocation,
   useNavigate,
-} from 'react-router-dom'
+} from "react-router-dom";
 import {
   Search,
   ShoppingBag,
@@ -18,57 +18,116 @@ import {
   ArrowLeft,
   Globe,
   Send,
-} from 'lucide-react'
-import { toast } from 'react-toastify'
-import { Brand } from './UI'
-import { useShop, number } from '../services/store'
-const developerUrl = 'https://www.parsadm.ir'
-const links = [
-  ['صفحه اصلی', '/'],
-  ['فروشگاه', '/shop'],
-  ['دسته‌بندی‌ها', '/#categories'],
-  ['تخفیف‌ها', '/shop?discount=1'],
-  ['درباره ما', '/about'],
-]
+} from "lucide-react";
+import { toast } from "react-toastify";
+import { Brand } from "./UI";
+import { useShop, number, products } from "../services/store";
+const developerUrl = "https://www.parsadm.ir";
+const categories = [...new Set(products.map((product) => product.category))];
+const links: [string, string | null][] = [
+  ["صفحه اصلی", "/"],
+  ["فروشگاه", "/shop"],
+  ["دسته‌بندی‌ها", null],
+  ["تخفیف‌ها", "/shop?discount=1"],
+  ["درباره ما", "/about"],
+];
+
+function CategoryMenu({
+  label,
+  onSelect,
+}: {
+  label: string;
+  onSelect?: () => void;
+}) {
+  const disclosure = useRef<HTMLDetailsElement>(null);
+  const close = () => disclosure.current?.removeAttribute("open");
+
+  useEffect(() => {
+    function dismissOutside(event: PointerEvent) {
+      if (!disclosure.current?.contains(event.target as Node)) close();
+    }
+    document.addEventListener("pointerdown", dismissOutside);
+    return () => document.removeEventListener("pointerdown", dismissOutside);
+  }, []);
+
+  return (
+    <details
+      ref={disclosure}
+      className="category-menu"
+      onBlur={(event) => {
+        if (!event.currentTarget.contains(event.relatedTarget)) close();
+      }}
+      onKeyDown={(event) => {
+        if (event.key === "Escape" && event.currentTarget.open) {
+          event.preventDefault();
+          event.currentTarget.querySelector("summary")?.focus();
+          close();
+        }
+      }}
+    >
+      <summary>
+        {label} <ChevronDown size={14} />
+      </summary>
+      <div>
+        {categories.map((category) => (
+          <Link
+            key={category}
+            to={"/shop?category=" + encodeURIComponent(category)}
+            onClick={() => {
+              close();
+              onSelect?.();
+            }}
+          >
+            {category}
+          </Link>
+        ))}
+      </div>
+    </details>
+  );
+}
+
 export default function Layout() {
   const l = useLocation(),
     nav = useNavigate(),
-    { db, update } = useShop()
-  const [panel, set] = useState(''),
-    [email, E] = useState('')
-  const close = () => set('')
+    { db, update } = useShop();
+  const [panel, set] = useState(""),
+    [email, E] = useState("");
+  const close = () => set("");
   useEffect(() => {
-    if (l.hash === '#categories') {
+    if (l.hash === "#categories") {
       const id = setTimeout(
-        () => document.getElementById('categories')?.scrollIntoView(),
+        () => document.getElementById("categories")?.scrollIntoView(),
         100,
-      )
-      return () => clearTimeout(id)
+      );
+      return () => clearTimeout(id);
     }
-    window.scrollTo(0, 0)
-  }, [l.pathname, l.hash])
+    window.scrollTo(0, 0);
+  }, [l.pathname, l.hash]);
   useEffect(() => {
     document.title =
-      (document.querySelector('main h1')?.textContent ||
-        'فروشگاه پوشاک خیابانی') + ' | راد استور'
-  }, [l.pathname])
+      (document.querySelector("main h1")?.textContent ||
+        "فروشگاه پوشاک خیابانی") + " | راد استور";
+  }, [l.pathname]);
   const menu = (onSelect?: () => void) =>
-    links.map(([name, url]) => (
-      <NavLink
-        key={url}
-        onClick={onSelect}
-        className={
-          (url === '/' && l.pathname === '/' && !l.hash) ||
-          (url !== '/' && l.pathname + l.search + l.hash === url)
-            ? 'selected'
-            : ''
-        }
-        to={url}
-      >
-        {name}
-        {name === 'دسته‌بندی‌ها' && <ChevronDown size={12} />}
-      </NavLink>
-    ))
+    links.map(([name, url]) =>
+      !url ? (
+        <CategoryMenu key={name} label={name} onSelect={onSelect} />
+      ) : (
+        <NavLink
+          key={url}
+          onClick={onSelect}
+          className={
+            (url === "/" && l.pathname === "/" && !l.hash) ||
+            (url !== "/" && l.pathname + l.search + l.hash === url)
+              ? "selected"
+              : ""
+          }
+          to={url}
+        >
+          {name}
+        </NavLink>
+      ),
+    );
   return (
     <>
       <header>
@@ -76,7 +135,7 @@ export default function Layout() {
           <div className="brand-group">
             <button
               className="mobile-only"
-              onClick={() => set('menu')}
+              onClick={() => set("menu")}
               aria-label="منوی اصلی"
             >
               <Menu />
@@ -85,7 +144,7 @@ export default function Layout() {
           </div>
           <nav className="desktop-nav">{menu()}</nav>
           <div className="tools">
-            <button onClick={() => set('search')} aria-label="جستجو">
+            <button onClick={() => set("search")} aria-label="جستجو">
               <Search />
             </button>
             <Link to="/favorites" aria-label="علاقه‌مندی‌ها">
@@ -93,7 +152,7 @@ export default function Layout() {
             </Link>
             <button
               aria-label="حساب کاربری"
-              onClick={() => (db.session ? set('account') : nav('/login'))}
+              onClick={() => (db.session ? set("account") : nav("/login"))}
             >
               <UserRound />
             </button>
@@ -135,10 +194,10 @@ export default function Layout() {
           <div>
             <h3>دسترسی سریع</h3>
             {[
-              ...links.slice(1, 2),
-              ['حساب کاربری', '/dashboard'],
-              ['تماس با ما', '/contact'],
-              ['درباره ما', '/about'],
+              ["فروشگاه", "/shop"],
+              ["حساب کاربری", "/dashboard"],
+              ["تماس با ما", "/contact"],
+              ["درباره ما", "/about"],
             ].map(([a, b]) => (
               <Link to={b} key={b}>
                 {a}
@@ -147,8 +206,8 @@ export default function Layout() {
           </div>
           <div>
             <h3>دسته‌بندی‌ها</h3>
-            {['پوشاک مردانه', 'پوشاک زنانه', 'کفش', 'اکسسوری'].map((v) => (
-              <Link to={'/shop?category=' + v} key={v}>
+            {categories.map((v) => (
+              <Link to={"/shop?category=" + v} key={v}>
                 {v}
               </Link>
             ))}
@@ -159,15 +218,15 @@ export default function Layout() {
             <form
               className="inline-form"
               onSubmit={(e) => {
-                e.preventDefault()
-                const n = email.trim().toLowerCase()
+                e.preventDefault();
+                const n = email.trim().toLowerCase();
                 if (db.subscriptions.includes(n))
-                  return void toast.info('این ایمیل قبلاً ثبت شده است')
+                  return void toast.info("این ایمیل قبلاً ثبت شده است");
                 update((d) => {
-                  d.subscriptions.push(n)
-                })
-                toast.success('ایمیل شما ثبت شد')
-                E('')
+                  d.subscriptions.push(n);
+                });
+                toast.success("ایمیل شما ثبت شد");
+                E("");
               }}
             >
               <input
@@ -186,12 +245,8 @@ export default function Layout() {
         </div>
         <div className="wrap footnote">
           <span>
-            طراحی و توسعه توسط{' '}
-            <a
-              href={developerUrl}
-              target="_blank"
-              rel="noreferrer"
-            >
+            طراحی و توسعه توسط{" "}
+            <a href={developerUrl} target="_blank" rel="noreferrer">
               Parsa Dokht Mohammadi
             </a>
           </span>
@@ -202,21 +257,21 @@ export default function Layout() {
           key={panel}
           close={close}
           title={
-            panel === 'search'
-              ? 'جستجو در فروشگاه'
-              : panel === 'menu'
-                ? 'منوی اصلی'
-                : 'حساب کاربری'
+            panel === "search"
+              ? "جستجو در فروشگاه"
+              : panel === "menu"
+                ? "منوی اصلی"
+                : "حساب کاربری"
           }
         >
-          {panel === 'search' ? (
+          {panel === "search" ? (
             <form
               className="inline-form"
               onSubmit={(e) => {
-                e.preventDefault()
-                const q = String(new FormData(e.currentTarget).get('q') ?? '')
-                close()
-                nav('/search?q=' + encodeURIComponent(q))
+                e.preventDefault();
+                const q = String(new FormData(e.currentTarget).get("q") ?? "");
+                close();
+                nav("/search?q=" + encodeURIComponent(q));
               }}
             >
               <input autoFocus name="q" placeholder="نام محصول یا برند" />
@@ -224,20 +279,20 @@ export default function Layout() {
                 <Search />
               </button>
             </form>
-          ) : panel === 'menu' ? (
+          ) : panel === "menu" ? (
             <div className="stack">{menu(close)}</div>
-          ) : panel === 'logout' ? (
+          ) : panel === "logout" ? (
             <>
               <p>از حساب خود خارج می‌شوید؟</p>
               <button
                 className="btn red"
                 onClick={() => {
-                  close()
+                  close();
                   update((d) => {
-                    d.session = null
-                  })
-                  nav('/')
-                  toast.success('از حساب خارج شدید')
+                    d.session = null;
+                  });
+                  nav("/");
+                  toast.success("از حساب خارج شدید");
                 }}
               >
                 تأیید خروج
@@ -248,7 +303,7 @@ export default function Layout() {
               <Link onClick={close} to="/dashboard">
                 پیشخوان حساب
               </Link>
-              <button onClick={() => set('logout')}>
+              <button onClick={() => set("logout")}>
                 <X size={15} /> خروج از حساب
               </button>
             </div>
@@ -256,5 +311,5 @@ export default function Layout() {
         </Modal>
       )}
     </>
-  )
+  );
 }
